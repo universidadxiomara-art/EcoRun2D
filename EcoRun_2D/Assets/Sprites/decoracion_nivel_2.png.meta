@@ -1,0 +1,678 @@
+fileFormatVersion: 2
+guid: 62fa68f0f64902d48b040f6d081d4758
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1053730358162369565
+    second: decoracion_nivel_2_0
+  - first:
+      213: 7085321890440843322
+    second: decoracion_nivel_2_1
+  - first:
+      213: 93241409556415434
+    second: decoracion_nivel_2_2
+  - first:
+      213: -6871543288194953901
+    second: decoracion_nivel_2_3
+  - first:
+      213: -5833376263627366677
+    second: decoracion_nivel_2_4
+  - first:
+      213: 9066234035151474669
+    second: decoracion_nivel_2_5
+  - first:
+      213: 8645393748302859801
+    second: decoracion_nivel_2_6
+  - first:
+      213: 5560050428130845773
+    second: decoracion_nivel_2_7
+  - first:
+      213: -5829408998123872274
+    second: decoracion_nivel_2_8
+  - first:
+      213: -5818183583007777250
+    second: decoracion_nivel_2_9
+  - first:
+      213: 4922475983308512518
+    second: decoracion_nivel_2_10
+  - first:
+      213: 7341948638406575761
+    second: decoracion_nivel_2_11
+  - first:
+      213: -5466594050608757835
+    second: decoracion_nivel_2_12
+  - first:
+      213: 4535584946765759360
+    second: decoracion_nivel_2_13
+  - first:
+      213: 1940372964808521415
+    second: decoracion_nivel_2_14
+  - first:
+      213: -505348920718078432
+    second: decoracion_nivel_2_15
+  - first:
+      213: 3459221490073808025
+    second: decoracion_nivel_2_16
+  - first:
+      213: -2547641800600915829
+    second: decoracion_nivel_2_17
+  - first:
+      213: -9029839109243148396
+    second: decoracion_nivel_2_18
+  - first:
+      213: 7793459381645139392
+    second: decoracion_nivel_2_19
+  - first:
+      213: 7644174907986647699
+    second: decoracion_nivel_2_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: decoracion_nivel_2_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 221
+        width: 90
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3dfa872d56061f0800000000000000
+      internalID: -1053730358162369565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_1
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 239
+        width: 77
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30960f38be145260800000000000000
+      internalID: 7085321890440843322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_2
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 120
+        width: 163
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac387f661924b4100800000000000000
+      internalID: 93241409556415434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_3
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 304
+        width: 89
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d8b6059cf53a0a0800000000000000
+      internalID: -6871543288194953901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_4
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 296
+        width: 98
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee9b4dd13fab0fa0800000000000000
+      internalID: -5833376263627366677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_5
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 214
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def82cbe1dbb1dd70800000000000000
+      internalID: 9066234035151474669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_6
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 214
+        width: 58
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e89fe0fcb9af770800000000000000
+      internalID: 8645393748302859801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_7
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 241
+        width: 89
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d446ffde764492d40800000000000000
+      internalID: 5560050428130845773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_8
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 242
+        width: 62
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef5c58d667c91fa0800000000000000
+      internalID: -5829408998123872274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_9
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 118
+        width: 90
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1edfc87bd8a14fa0800000000000000
+      internalID: -5818183583007777250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_10
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 125
+        width: 48
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60dde7093d5205440800000000000000
+      internalID: 4922475983308512518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_11
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 121
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19603672367d3e560800000000000000
+      internalID: 7341948638406575761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_12
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 62
+        width: 146
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3833a9ca1c224b0800000000000000
+      internalID: -5466594050608757835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_13
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 155
+        width: 52
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08305908a72a1fe30800000000000000
+      internalID: 4535584946765759360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_14
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 62
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6fe235ee69dea10800000000000000
+      internalID: 1940372964808521415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_15
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 97
+        width: 53
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ec8f485d3acf8f0800000000000000
+      internalID: -505348920718078432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_16
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 29
+        width: 91
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99c2f331e9f910030800000000000000
+      internalID: 3459221490073808025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_17
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 29
+        width: 126
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80fe34c745f4acd0800000000000000
+      internalID: -2547641800600915829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_18
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 27
+        width: 95
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 497e1aa1c219fa280800000000000000
+      internalID: -9029839109243148396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_19
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 27
+        width: 111
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cdd46e140ee72c60800000000000000
+      internalID: 7793459381645139392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: decoracion_nivel_2_20
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 43
+        width: 91
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a9f770490951a60800000000000000
+      internalID: 7644174907986647699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      decoracion_nivel_2_0: -1053730358162369565
+      decoracion_nivel_2_1: 7085321890440843322
+      decoracion_nivel_2_10: 4922475983308512518
+      decoracion_nivel_2_11: 7341948638406575761
+      decoracion_nivel_2_12: -5466594050608757835
+      decoracion_nivel_2_13: 4535584946765759360
+      decoracion_nivel_2_14: 1940372964808521415
+      decoracion_nivel_2_15: -505348920718078432
+      decoracion_nivel_2_16: 3459221490073808025
+      decoracion_nivel_2_17: -2547641800600915829
+      decoracion_nivel_2_18: -9029839109243148396
+      decoracion_nivel_2_19: 7793459381645139392
+      decoracion_nivel_2_2: 93241409556415434
+      decoracion_nivel_2_20: 7644174907986647699
+      decoracion_nivel_2_3: -6871543288194953901
+      decoracion_nivel_2_4: -5833376263627366677
+      decoracion_nivel_2_5: 9066234035151474669
+      decoracion_nivel_2_6: 8645393748302859801
+      decoracion_nivel_2_7: 5560050428130845773
+      decoracion_nivel_2_8: -5829408998123872274
+      decoracion_nivel_2_9: -5818183583007777250
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
